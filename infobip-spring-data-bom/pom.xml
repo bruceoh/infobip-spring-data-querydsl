@@ -94,6 +94,11 @@
 			</dependency>
 			<dependency>
 				<groupId>com.infobip</groupId>
+				<artifactId>infobip-spring-data-jdbc-ksp-annotation-processor</artifactId>
+				<version>${project.version}</version>
+			</dependency>
+			<dependency>
+				<groupId>com.infobip</groupId>
 				<artifactId>infobip-spring-data-r2dbc-querydsl</artifactId>
 				<version>${project.version}</version>
 			</dependency>

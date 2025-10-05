@@ -7,8 +7,6 @@ import lombok.With;
 import org.springframework.data.annotation.Id;
 import org.springframework.data.annotation.PersistenceCreator;
 
-;
-
 @ToString
 @Getter
 @EqualsAndHashCode
@@ -18,7 +16,6 @@ public class NoArgsEntity {
     @Id
     private final Long id;
     private final String value;
-
     NoArgsEntity(Long id) {
         this.id = id;
         this.value = null;
